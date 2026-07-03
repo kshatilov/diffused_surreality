@@ -1,0 +1,4 @@
+# Ignore everything except the live viewer script
+*
+!surreal_harmony_live.py
+!.gitignore
